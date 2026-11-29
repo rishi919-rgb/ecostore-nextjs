@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 44" fill="none">
+  <rect x="2" y="4" width="36" height="36" rx="10" fill="#059669"/>
+  <path d="M13 18C13 14.6863 15.6863 12 19 12H21C24.3137 12 27 14.6863 27 18V20H13V18Z" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M10 20H30L28.4 31.5C28.15 33.2 26.7 34.5 24.98 34.5H15.02C13.3 34.5 11.85 33.2 11.6 31.5L10 20Z" fill="white" fill-opacity="0.95"/>
+  <circle cx="16.5" cy="24.5" r="1.4" fill="#059669"/>
+  <circle cx="23.5" cy="24.5" r="1.4" fill="#059669"/>
+  <text x="48" y="29" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" fill="#0F172A">Eco<tspan fill="#059669">Store</tspan></text>
+</svg>

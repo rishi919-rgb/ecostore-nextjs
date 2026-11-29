@@ -1,0 +1,16 @@
+export enum Routes {
+  Home = "/",
+  Products = "/products",
+  Categories = "/categories",
+  Contact = "/contact",
+  About = "/about",
+  Terms = "/terms",
+  Cart = "/cart",
+  Checkout = "/checkout",
+  Orders = "/orders",
+  Wishlist = "/wishlist",
+  Account = "/account",
+  Login = "/login",
+  Register = "/register",
+  Admin = "/admin",
+}

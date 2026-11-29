@@ -1,0 +1,20 @@
+export type ProductType = {
+  _id: string;
+  legacyId?: number;
+  name: string;
+  slug: string;
+  description: string;
+  price: number;
+  stock: number;
+  category: string;
+  subCategory: string;
+  brand: string;
+  images: string[];
+  variants: string[];
+  rating: number;
+  numReviews: number;
+  isFeatured: boolean;
+  isActive: boolean;
+  createdAt?: string;
+  updatedAt?: string;
+};
