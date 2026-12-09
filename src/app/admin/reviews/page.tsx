@@ -2,12 +2,16 @@ import Link from "next/link";
 import { Star } from "lucide-react";
 import { connectToDatabase } from "@/lib/mongodb";
 import { Review } from "@/models/Review";
+import { User } from "@/models/User";
+import { Product } from "@/models/Product";
 import DeleteReviewButton from "@/components/admin/DeleteReviewButton";
 
 export const dynamic = "force-dynamic";
 
 export default async function AdminReviewsPage() {
   await connectToDatabase();
+  void User.modelName;
+  void Product.modelName;
 
   const reviews = await Review.find()
     .populate("user", "name email")

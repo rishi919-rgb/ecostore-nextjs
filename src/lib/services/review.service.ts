@@ -3,6 +3,7 @@ import { connectToDatabase } from "@/lib/mongodb";
 import { Order } from "@/models/Order";
 import { Product } from "@/models/Product";
 import { Review, type IReview } from "@/models/Review";
+import { User } from "@/models/User";
 import type { ReviewDTO } from "@/types";
 
 export function serializeReview(doc: Partial<IReview> & { _id: unknown }): ReviewDTO {
@@ -69,6 +70,7 @@ export async function canUserReviewProduct(
 
 export async function getProductReviews(productId: string): Promise<ReviewDTO[]> {
   await connectToDatabase();
+  void User.modelName;
   if (!mongoose.Types.ObjectId.isValid(productId)) return [];
 
   const docs = await Review.find({ product: productId })
